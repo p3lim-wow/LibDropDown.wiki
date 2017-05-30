@@ -2,7 +2,7 @@ A widget that holds a [menu](https://github.com/p3lim-wow/LibDropDown/wiki/LibDr
 
 ### Methods:
 
-- [Add](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownMenuTemplate:Add)
+- [Add](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownMenuTemplate:AddLine)
 - [Toggle](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownMenuTemplate:Toggle)
 - [SetAnchor](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownMenuTemplate:SetAnchor)
 - [GetAnchor](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownMenuTemplate:GetAnchor)
