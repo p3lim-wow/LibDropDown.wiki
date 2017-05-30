@@ -1,4 +1,4 @@
-A widget that holds a menu, similiar to [UIDropDownMenuButtonTemplate](https://www.townlong-yak.com/framexml/go/UIDropDownMenuButtonTemplate).
+A widget that holds a [menu](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownMenuTemplate), similiar to [UIDropDownMenuButtonTemplate](https://www.townlong-yak.com/framexml/go/UIDropDownMenuButtonTemplate).
 
 ### Methods:
 
