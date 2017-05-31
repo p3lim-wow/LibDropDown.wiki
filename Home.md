@@ -1,4 +1,4 @@
-Sections:
+### Sections:
 - [LibDropDown](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDown)
 - [LibDropDownButtonTemplate](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownButtonTemplate)
 - [LibDropDownMenuTemplate](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownMenuTemplate)
