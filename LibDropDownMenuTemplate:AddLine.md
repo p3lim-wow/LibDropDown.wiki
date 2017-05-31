@@ -8,7 +8,7 @@ Everything™ is optional, some are exclusive with others.
 	- `isTitle`: Turns the `text` into a title _(boolean)_
 	- `isSpacer`: Turns the line into a spacer _(boolean)_
 	- `func`: Function to execute when clicking the line _(function)_  
-	  Arguments passed: `button`, `args` (unpacked).
+	    Arguments passed: `button`, `args` (unpacked).
 	- `args`: Table of arguments to pass through to the click function _(table)_
 	- `tooltip`: Tooltip contents _(string)_
 	- `tooltipTitle`: Tooltip title _(string)_
@@ -20,8 +20,8 @@ Everything™ is optional, some are exclusive with others.
 	- `colorG`: Green color channel, 0-1 _(number)_
 	- `colorB`: Blue color channel, 0-1 _(number)_
 	- `colorOpacity`: Alpha channel, 0-1 _(number)_
-	- `colorPickerCallback`: Callback function for the color picker _(function)_
-	  Arguments passed: `color`, see [SharedXML\Util.lua's ColorMixin](https://www.townlong-yak.com/framexml/live/go/ColorMixin).
+	- `colorPickerCallback`: Callback function for the color picker _(function)_  
+	    Arguments passed: `color`, see [SharedXML\Util.lua's ColorMixin](https://www.townlong-yak.com/framexml/live/go/ColorMixin).
 	- `icon`: Texture path for the icon to embed into the start of `text` _(string)_
 	- `iconTexCoords`: Texture coordinates for cropping the `icon` _(array)_
 	- `iconWidth`: Width of the displayed `icon` _(number)_
@@ -35,9 +35,9 @@ Everything™ is optional, some are exclusive with others.
 	- `atlasOffsetY`: Vertical offset for `atlas` _(number)_
 	- `atlasOffset`: Common offset for both axis for `atlas` _(number)_
 	- `disabled`: Disables the whole line _(boolean)_
-	- `menu`: Sub-menu for the current menu line _(array)_
-	  This needs to contain one or more tables of `data` (all of the above) in an  
-	  indexed array. Can be chained.
+	- `menu`: Sub-menu for the current menu line _(array)_  
+	    This needs to contain one or more tables of `data` (all of the above) in an  
+	    indexed array. Can be chained.
 #### Notes
 The following are exclusive options, only one can be used at a time:
 - isSpacer
