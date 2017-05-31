@@ -17,7 +17,8 @@ A menu widget, can be used separately without a [button](https://github.com/p3li
 ### Example:
 
 ```Lua
-local Menu = CreateFrame('Frame', nil, UIParent, 'LibDropDownMenuTemplate')
+
+local Menu = LibDropDown:CreateMenu(UIParent, 'MyMenu')
 Menu:SetAnchor('CENTER')
 Menu:SetStyle('DEFAULT')
 
