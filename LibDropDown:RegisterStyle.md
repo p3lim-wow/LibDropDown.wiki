@@ -22,4 +22,5 @@ Register a style for use with [Button](https://github.com/p3lim-wow/LibDropDown/
   See [CreateFont](http://wowprogramming.com/docs/api/CreateFont), and [SharedXML/SharedFontStyles.xml](https://www.townlong-yak.com/framexml/ptr/SharedFontStyles.xml).
 - All colors must be color objects (by reference).  
   See [CreateColor](https://www.townlong-yak.com/framexml/live/go/CreateColor).
-- `radioTexture` is dependant on texture coordinates, see [Interface/Common/UI-DropDownRadioChecks](https://github.com/Gethe/wow-ui-textures/blob/live/COMMON/UI-DropDownRadioChecks.PNG).
+- `radioTexture` is dependant on texture coordinates.  
+  See [Interface/Common/UI-DropDownRadioChecks](https://github.com/Gethe/wow-ui-textures/blob/live/COMMON/UI-DropDownRadioChecks.PNG).
