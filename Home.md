@@ -1,5 +1,3 @@
-### WIP
-
 Sections:
 - [LibDropDown](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDown)
 - [LibDropDownButtonTemplate](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownButtonTemplate)
