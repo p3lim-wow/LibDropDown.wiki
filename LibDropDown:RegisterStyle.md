@@ -24,3 +24,5 @@ Register a style for use with [Button](https://github.com/p3lim-wow/LibDropDown/
   See [CreateColor](https://www.townlong-yak.com/framexml/live/go/CreateColor).
 - `radioTexture` is dependant on texture coordinates.  
   See [Interface/Common/UI-DropDownRadioChecks](https://github.com/Gethe/wow-ui-textures/blob/live/COMMON/UI-DropDownRadioChecks.PNG).
+
+See the [/styles](https://github.com/p3lim-wow/LibDropDown/tree/master/styles) directory for examples.
