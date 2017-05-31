@@ -1,6 +1,6 @@
 ### LibDropDown:RegisterStyle(_name, data_)
 
-Register a style for use with `Button:SetStyle(name)` and `Menu:SetStyle(name)`.
+Register a style for use with [Button](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownButtonTemplate) and [Menu](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownMenuTemplate).
 
 - `name`: Any name _(string)_
 - `data`: Table containing (all optional) values:
