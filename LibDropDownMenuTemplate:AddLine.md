@@ -35,6 +35,8 @@ Everything™ is optional, some are exclusive with others.
 	- `atlasOffsetY`: Vertical offset for `atlas` _(number)_
 	- `atlasOffset`: Common offset for both axis for `atlas` _(number)_
 	- `disabled`: Disables the whole line _(boolean)_
+	- `texture`: Sets background texture that spans the line _(string)_
+	- `textureColor`: Sets the color of the background texture _([ColorMixin object](https://www.townlong-yak.com/framexml/live/go/ColorMixin))_
 	- `font`: Font to use for the line _(string)_
 	- `fontSize`: Font size to use for the line, requires `font` to be set _(number)_
 	- `fontFlags`: Font flags to use for the line, requires `font` to be set _(string)_
