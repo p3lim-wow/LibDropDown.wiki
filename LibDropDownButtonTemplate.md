@@ -3,8 +3,8 @@ A widget that holds a [menu](https://github.com/p3lim-wow/LibDropDown/wiki/LibDr
 ### Methods:
 
 - [Add](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownMenuTemplate:AddLines)
-- [Remove](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownMenuTemplate:Remove)
-- [Clear](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownMenuTemplate:Clear)
+- [Remove](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownMenuTemplate:RemoveLine)
+- [Clear](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownMenuTemplate:ClearLines)
 - [Toggle](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownMenuTemplate:Toggle)
 - [SetAnchor](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownMenuTemplate:SetAnchor)
 - [GetAnchor](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownMenuTemplate:GetAnchor)
