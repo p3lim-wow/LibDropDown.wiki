@@ -6,7 +6,7 @@
 
 A test implementation can be found in [/tests/dropdown.lua](https://github.com/p3lim-wow/LibDropDown/blob/master/tests/dropdown.lua).
 
-#### Implement with a button:
+#### Example with a button:
 ```Lua
 local Menu = CreateFrame('Frame', 'MyFrame', UIParent, 'LibDropDownButtonTemplate')
 Menu:SetPoint('CENTER', 0, -50)
@@ -24,7 +24,7 @@ Menu:Add({
 })
 ```
 
-#### Implement just a menu:
+#### Example menu only:
 ```Lua
 local Menu = LibStub('LibDropDown'):NewMenu(MyFrame, 'MyFrameDropDown')
 Menu:SetAnchor('CENTER', 0, -50)
