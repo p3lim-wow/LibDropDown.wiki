@@ -1,14 +1,14 @@
 ### Sections:
-- [LibDropDown](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDown)
-- [LibDropDownButtonTemplate](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownButtonTemplate)
-- [LibDropDownMenuTemplate](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownMenuTemplate)
-- [LibDropDownLineTemplate](https://github.com/p3lim-wow/LibDropDown/wiki/LibDropDownLineTemplate)
+- [LibDropDown](LibDropDown)
+- [Menu](Menu)
+- [Line](Line)
+- [Button](Button)
 
 A test implementation can be found in [/tests/dropdown.lua](https://github.com/p3lim-wow/LibDropDown/blob/master/tests/dropdown.lua).
 
 #### Example with a button:
 ```Lua
-local Menu = CreateFrame('Frame', 'MyFrame', UIParent, 'LibDropDownButtonTemplate')
+local Menu = LibStub('LibDropDown'):NewButton(UIParent, 'MyMenuButton')
 Menu:SetPoint('CENTER', 0, -50)
 Menu:SetJustifyH('LEFT')
 Menu:SetStyle('MENU') -- can be omitted, defaults to 'DEFAULT'
