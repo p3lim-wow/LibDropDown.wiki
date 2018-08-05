@@ -1,3 +1,8 @@
+Documentation for the [Menu](Menu) object.
+Created with [LibDropDown:NewMenu()](LibDropDown#libdropdownnewmenuparent-name).
+
+***
+
 ### Menu:Toggle()
 
 Toggles the dropdown menu, closing all others (see [LibDropDown:CloseAll()](LibDropDown#libdropdowncloseall)).

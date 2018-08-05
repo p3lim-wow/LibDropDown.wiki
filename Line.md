@@ -1,3 +1,8 @@
+Documentation for the [Line](Line) object.
+Created with [LibDropDown:CreateLine()](LibDropDown#libdropdowncreatelinemenu).
+
+***
+
 ### Line:SetRadioState(_state_)
 
 Sets the state of a radio button.

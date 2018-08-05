@@ -1,3 +1,10 @@
+Documentation for the [Button](Button) object.
+Created with [LibDropDown:NewButton()](LibDropDown#libdropdownnewbuttonparent-name).
+
+For all intents and purposes, this is the equivalent to [UIDropDownMenuButtonTemplate](https://www.townlong-yak.com/framexml/live/go/UIDropDownMenuButtonTemplate).
+
+***
+
 ### Button:Add(_..._)
 
 See [Menu:AddLines()](Menu#menuaddlines).
