@@ -65,18 +65,6 @@ See [Menu:GetStyle()](Menu#menugetstyle).
 
 ***
 
-### Button:SetTimeout(_timeout_)
-
-See [Menu:SetTimeout(_timeout_)](Menu#menusettimeouttimeout).
-
-***
-
-### Button:GetTimeout()
-
-See [Menu:GetTimeout()](Menu#menugettimeout).
-
-***
-
 ### Button:SetJustifyH(_..._)
 
 See [Widget:SetJustifyH](http://wowprogramming.com/docs/widgets/FontInstance/SetJustifyH).

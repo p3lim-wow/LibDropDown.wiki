@@ -147,17 +147,3 @@ Allows the anchor to be overridden and places the menu on the cursor.
 ### Menu:IsAnchorCursor()
 
 Returns the boolean state of whether the menu should be anchored to the cursor or not.
-
-***
-
-### Menu:SetTimeout(_timeout_)
-
-Sets the amount of time before the menu automatically hides.
-
-* `timeout`: Sets the timeout in seconds before hiding the menu(s) _(number)_
-
-***
-
-### Menu:GetTimeout()
-
-Returns the amount of time in seconds before the menu automatically hides itself.
