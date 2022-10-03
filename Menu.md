@@ -147,3 +147,11 @@ Allows the anchor to be overridden and places the menu on the cursor.
 ### Menu:IsAnchorCursor()
 
 Returns the boolean state of whether the menu should be anchored to the cursor or not.
+
+***
+
+### Menu:SetCheckAlignment(_alignment_)
+
+Sets the alignment of check/radio buttons within the menu.
+
+* `alignment`: Either "LEFT" or "RIGHT" (default) _(string)_

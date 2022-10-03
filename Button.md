@@ -92,3 +92,9 @@ See [Widget:GetText](http://wowprogramming.com/docs/widgets/Button/GetText).
 ### Button:SetFormattedText(_..._)
 
 See [Widget:SetFormattedText](http://wowprogramming.com/docs/widgets/Button/SetFormattedText).
+
+***
+
+### Button:SetCheckAlignment(...)
+
+See [Menu:SetCheckAlignment(...)](Menu#menusetcheckalignment).
