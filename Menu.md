@@ -3,6 +3,12 @@ Created with [LibDropDown:NewMenu()](LibDropDown#libdropdownnewmenuparent-name).
 
 ***
 
+### Menu:Refresh()
+
+See [Menu:Toggle()](Menu#refresh).
+
+***
+
 ### Menu:Toggle()
 
 Toggles the dropdown menu, closing all others (see [LibDropDown:CloseAll()](LibDropDown#libdropdowncloseall)).
