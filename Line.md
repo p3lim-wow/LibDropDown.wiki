@@ -78,6 +78,12 @@ Sets the texture (and optional color) on the Line.
 
 ***
 
+### Line:UpdateState()
+
+Updates the displayed state of the line.
+
+***
+
 ### Line:Reset()
 
 Resets the state of the Line back to default.  

@@ -109,6 +109,15 @@ Returns the number of lines in the menu.
 
 ***
 
+### Menu:Refresh()
+
+Iterates through every line and refreshes it with the latest data.
+
+If used to refresh the checked state of a line, make sure to set the lines' `data.checked` to a
+function that will return the current state.
+
+***
+
 ### Menu:SetStyle(_name_)
 
 Sets the active style for all menus related to this one.
