@@ -44,20 +44,20 @@ Returns `true`/`false` whether a style with the given name is already registered
 
 ***
 
+### LibDropDown:CreateLine(_Menu_)
+
+Creates and returns a new [Line](Line) object for the given [Menu](Menu).
+
+* `Menu` - [Menu](Menu) object to parent the new [Line](Line) _(object)_
+
+***
+
 ### LibDropDown:NewButton(_parent[, name]_)
 
 Creates and returns a new menu button object.
 
 * `parent`: parent for the new button _(string|object)_
 * `name`: name for the new button _(string, default = derived from parent)_
-
-***
-
-### LibDropDown:CreateLine(_Menu_)
-
-Creates and returns a new [Line](Line) object for the given [Menu](Menu).
-
-* `Menu` - [Menu](Menu) object to parent the new [Line](Line) _(object)_
 
 ***
 
