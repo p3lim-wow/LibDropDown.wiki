@@ -3,12 +3,6 @@ Created with [LibDropDown:NewMenu()](LibDropDown#libdropdownnewmenuparent-name).
 
 ***
 
-### Menu:Refresh()
-
-See [Menu:Toggle()](Menu#refresh).
-
-***
-
 ### Menu:Toggle()
 
 Toggles the dropdown menu, closing all others (see [LibDropDown:CloseAll()](LibDropDown#libdropdowncloseall)).
@@ -170,3 +164,9 @@ Returns the boolean state of whether the menu should be anchored to the cursor o
 Sets the alignment of check/radio buttons within the menu.
 
 * `alignment`: Either "LEFT" or "RIGHT" (default) _(string)_
+
+***
+
+### Menu:Refresh()
+
+See [Menu:Toggle()](Menu#refresh).
